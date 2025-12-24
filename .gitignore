@@ -1,2 +1,3 @@
-!cache/
-!rsconnect/
+cache/
+rsconnect/
+**/.DS_Store
